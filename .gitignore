@@ -1,15 +1,31 @@
+# Build artifacts
+**/build/
 *.iml
 .gradle
 /local.properties
+.DS_Store
+
+# IDE settings
 /.idea/caches
 /.idea/libraries
 /.idea/modules.xml
 /.idea/workspace.xml
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
-.DS_Store
-/build
+/.idea/deploymentTargetSelector.xml
+/.idea/dbnavigator.xml
+
+# Log files
+*.log
+
+# Android Studio / IntelliJ
+*.ipr
+*.iws
+/out/
+
+# Captures
 /captures
+
+# External Native Build
 .externalNativeBuild
 .cxx
-local.properties
