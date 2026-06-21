@@ -1,0 +1,6 @@
+com.example.turnouber.test.app-core-1.5.0-0 /home/joao/.gradle/caches/transforms-3/056af3e7dc7720a031aff0bd7cfc2331/transformed/core-1.5.0/res
+com.example.turnouber.test.app-annotation-experimental-1.3.0-1 /home/joao/.gradle/caches/transforms-3/8c7e4114bc44d82f3529e645137fea77/transformed/annotation-experimental-1.3.0/res
+com.example.turnouber.test.app-androidTest-2 /home/joao/AndroidStudioProjects/TurnoUber/app/build/generated/res/resValues/androidTest/debug
+com.example.turnouber.test.app-mergeDebugAndroidTestResources-3 /home/joao/AndroidStudioProjects/TurnoUber/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.example.turnouber.test.app-mergeDebugAndroidTestResources-4 /home/joao/AndroidStudioProjects/TurnoUber/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.example.turnouber.test.app-merged_res-5 /home/joao/AndroidStudioProjects/TurnoUber/app/build/intermediates/merged_res/debugAndroidTest

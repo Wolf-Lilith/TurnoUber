@@ -1,0 +1,3 @@
+com.example.turnouber.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme
